@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-27T18:47:10Z",
+  "atualizado_em": "2026-11-28T17:26:57Z",
   "falhas": [],
   "pins": [
     {
@@ -70,6 +70,12 @@
     },
     {
       "categoria": "Aconchego",
+      "titulo": "",
+      "imagem": "https://i.pinimg.com/236x/78/ad/a2/78ada2cdc4a1d5ae6ef4c226396d0c84.jpg",
+      "link": "https://br.pinterest.com/pin/e1_AfqPShwaVM5x4costslmE93jA4ysdx5G1H2wmgzEtast54-yY7ec/"
+    },
+    {
+      "categoria": "Aconchego",
       "titulo": "This artistic living room idea is for renters and loft-dwellers who want gallery energy without losing softness. Raw concrete walls set the backdrop for framed Bauhaus-style posters, while a charcoal channel-tufted sofa and a rust-red corduroy lounger add deep, tactile comfort. A wavy black-and-white rug breaks the hard lines, plants trail off floating shelves, and a disco ball overhead throws late-afternoon light around the room like confetti. The mix to copy: brutalist shell, plush seating, one object that refuses to take itself seriously. Decorate your mood at retroradius.com.",
       "imagem": "https://i.pinimg.com/236x/ed/ef/ea/edefeabd91b5b72f2494b6ac7b4cc1eb.jpg",
       "link": "https://br.pinterest.com/pin/e1_AfqPShzRCYpK72Ft9tRkNoWciKfZ7JSwmhjwPPz7xJNdGdWYOsdk/"
@@ -115,12 +121,6 @@
       "titulo": "",
       "imagem": "https://i.pinimg.com/236x/8f/89/ce/8f89ce136c03c828163aa5a095469cab.jpg",
       "link": "https://br.pinterest.com/pin/e1_AfqPShw8M35SKfmFQy42x9iG0NnSJtjZ67ETW5qHA9hqV2ddBW_F/"
-    },
-    {
-      "categoria": "Aconchego",
-      "titulo": "",
-      "imagem": "https://i.pinimg.com/236x/ee/79/fd/ee79fdfdb0de339da05c6e0edc2f49b3.jpg",
-      "link": "https://br.pinterest.com/pin/e1_AfqPShxcaFQLtDIxItU2belMHF7Vk7BMQjruAChHrk5S8Q3bvfnF/"
     }
   ]
 }
